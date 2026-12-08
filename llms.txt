@@ -46,6 +46,7 @@ Cite freely with link attribution. This calculator uses a 25 BTU/sq ft baseline 
 - [200 sq ft room air conditioner](https://hvac-load-calc.com/what-size-air-conditioner-for-200-sq-ft-room.html): 6,000 BTU/hr in the 150 up to 250 row
 - [250 sq ft room air conditioner](https://hvac-load-calc.com/what-size-air-conditioner-for-250-sq-ft-room.html): 6,000 or 7,000 BTU/hr on the chart line
 - [Best mini split for a 1,200 sq ft house](https://hvac-load-calc.com/best-mini-split-for-1200-sq-ft-house.html): ENERGY STAR 21,000 or 23,000 BTU/h on the chart line; whole-area row next to the sum of room rows
+- [Best mini split for a DIY install](https://hvac-load-calc.com/best-mini-split-for-diy-install.html): EPA says adding or removing refrigerant and connecting or disconnecting pre-charged lines on a mini-split requires Section 608 technician certification
 - [300 sq ft room air conditioner](https://hvac-load-calc.com/what-size-air-conditioner-for-300-sq-ft-room.html): 7,000 or 8,000 BTU/hr on the chart line
 - [400 sq ft room air conditioner](https://hvac-load-calc.com/what-size-air-conditioner-for-400-sq-ft-room.html): 9,000 or 10,000 BTU/hr on the chart line
 - [500 sq ft room air conditioner](https://hvac-load-calc.com/what-size-air-conditioner-for-500-sq-ft-room.html): 12,000 BTU/hr in the 450 up to 550 row
