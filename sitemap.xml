@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://hvac-load-calc.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://hvac-load-calc.com/topics.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -116,13 +116,13 @@
   </url>
   <url>
     <loc>https://hvac-load-calc.com/what-size-air-conditioner-for-400-sq-ft-room.html</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hvac-load-calc.com/what-size-air-conditioner-for-500-sq-ft-room.html</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -197,7 +197,7 @@
   </url>
   <url>
     <loc>https://hvac-load-calc.com/portable-air-conditioner-sizing.html</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -234,13 +234,13 @@
   </url>
   <url>
     <loc>https://hvac-load-calc.com/energy-star-sizing-data.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://hvac-load-calc.com/what-size-air-conditioner-for-12x12-room.html</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -289,6 +289,12 @@
   <url>
     <loc>https://hvac-load-calc.com/best-mini-split-for-diy-install.html</loc>
     <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hvac-load-calc.com/what-size-air-conditioner-for-large-living-room.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
