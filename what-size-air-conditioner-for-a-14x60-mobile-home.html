@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>14x60 Mobile Home AC Size: 2 Tons at 840 Sq Ft</title>
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="shortcut icon" href="/assets/favicon.ico">
+<meta property="og:image" content="https://hvac-load-calc.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hvac-load-calc.com/assets/og-image.png">
+<meta name="twitter:title" content="14x60 Mobile Home AC Size: 2 Tons at 840 Sq Ft">
+<meta name="twitter:description" content="What size air conditioner for a 14x60 mobile home? At 840 sq ft, the manufactured-home cooling chart lists 2 tons. It is a guide, not a load calc.">
+<meta name="description" content="What size air conditioner for a 14x60 mobile home? At 840 sq ft, the manufactured-home cooling chart lists 2 tons. It is a guide, not a load calc.">
+<link rel="canonical" href="https://hvac-load-calc.com/what-size-air-conditioner-for-a-14x60-mobile-home.html">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="14x60 Mobile Home AC Size: 2 Tons at 840 Sq Ft">
+<meta property="og:description" content="What size air conditioner for a 14x60 mobile home? At 840 sq ft, the manufactured-home cooling chart lists 2 tons. It is a guide, not a load calc.">
+<meta property="og:url" content="https://hvac-load-calc.com/what-size-air-conditioner-for-a-14x60-mobile-home.html">
+<meta property="og:type" content="article">
+<link rel="stylesheet" href="assets/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "What Size Air Conditioner for a 14x60 Mobile Home?",
+  "description": "What size air conditioner for a 14x60 mobile home? At 840 sq ft, the manufactured-home cooling chart lists 2 tons. It is a guide, not a load calc.",
+  "url": "https://hvac-load-calc.com/what-size-air-conditioner-for-a-14x60-mobile-home.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://hvac-load-calc.com/what-size-air-conditioner-for-a-14x60-mobile-home.html"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Jeremy Panasuk",
+    "url": "https://hvac-load-calc.com/about.html"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "HVACLoadCalc",
+    "url": "https://hvac-load-calc.com/"
+  },
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://hvac-load-calc.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "What size air conditioner for a 14x60 mobile home",
+      "item": "https://hvac-load-calc.com/what-size-air-conditioner-for-a-14x60-mobile-home.html"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="/">HVACLoadCalc</a>
+  <nav aria-label="Site">
+    <a href="/#calc">Calculator</a>
+    <a href="what-size-ac-unit-for-1000-sq-ft.html">AC for 1,000 sq ft</a>
+    <a href="how-many-btu-per-square-foot.html">BTU per sq ft</a>
+    <a href="mini-split-room-size.html">Mini-split sizes</a>
+    <a href="electric-baseboard-watts.html">Baseboard watts</a>
+    <a href="duct-cfm-chart.html">Duct CFM guide</a>
+  </nav>
+</header>
+<main>
+<h1>What Size Air Conditioner for a 14x60 Mobile Home?</h1>
+<p class="small">Built by <a href="/about.html">Jeremy Panasuk</a>. Published December 22, 2026.</p>
+<div class="answer-box"><strong>Quick answer:</strong> What size air conditioner for a 14x60 mobile home? A 14x60 home is 840 square feet. The manufactured-home cooling chart for ENERGY STAR and HUD-standard homes lists 2 tons for floor area up to 840 square feet. The chart says it is a guide, not a substitute for a proper evaluation.</div>
+
+<h2>Mobile-home floor-area check</h2>
+<p>Confirm the home's width and length in feet. The check multiplies them to get the floor area (derived arithmetic) and returns the row of the <a href="https://www.putnam-fl.gov/wp-content/uploads/2026/08/HVAC_Sizing_-_HUD_MH_ada.pdf">manufactured-home cooling chart</a> for that area. The chart's two value columns sit under ENERGY STAR and HUD logos, so this page labels them that way and does not give them climate-zone names.</p>
+<div class="card">
+<div class="field"><label for="mhW">Width (ft)</label><input id="mhW" type="number" min="1" step="1" value="14"></div>
+<div class="field"><label for="mhL">Length (ft)</label><input id="mhL" type="number" min="1" step="1" value="60"></div>
+<div class="ans" id="mhO" aria-live="polite"></div>
+</div>
+<script>
+(function () {
+  var W = document.getElementById("mhW"), L = document.getElementById("mhL"), out = document.getElementById("mhO");
+  function f(n) { return Math.round(n).toLocaleString("en-US"); }
+  function u() {
+    var w = parseFloat(W.value), l = parseFloat(L.value), s = "";
+    if (!(w > 0 && l > 0)) { out.innerHTML = "<p>Enter the width and length in feet.</p>"; return; }
+    var a = w * l;
+    s += "<p>Floor area: " + w + " × " + l + " = " + f(a) + " sq ft (derived).</p>";
+    if (a <= 840) {
+      s += "<p class=\"big\">2 tons</p>";
+      s += "<p>Chart row “Up to 840” sq ft: equipment size 2 under the ENERGY STAR logo and 2 under the HUD logo.</p>";
+    } else if (a <= 1120) {
+      s += "<p class=\"big\">2 or 2.5 tons</p>";
+      s += "<p>Chart row “841 to 1,120” sq ft: equipment size 2 in one column and 2.5 in the other.</p>";
+    } else {
+      s += "<p>This check only covers the chart rows up to 1,120 sq ft. Read the full chart for larger homes.</p>";
+    }
+    if (!(w === 14 && l === 60)) s += "<p class=\"small\">A 14x60 home is 14 × 60 = 840 sq ft.</p>";
+    s += "<p class=\"small\">Chart disclaimer: “The values on the chart are intended as a guide for equipment selection for HUD manufactured homes. This information is not a substitute for a proper evaluation and judgment by a qualified person.”</p>";
+    out.innerHTML = s;
+  }
+  [W, L].forEach(function (e) { e.addEventListener("input", u); }); u();
+})();
+</script>
+
+<h2>Space calculation for a 14x60</h2>
+<p>A 14x60 footprint is 14 × 60 = 840 sq ft (derived). On the manufactured-home cooling chart, 840 sq ft is the top of the “Up to 840” row.</p>
+<div class="tbl-wrap"><table>
+<tr><th>Floor area (square feet)</th><th>Equipment size, ENERGY STAR column</th><th>Equipment size, HUD column</th></tr>
+<tr><td>Up to 840</td><td>2</td><td>2</td></tr>
+<tr><td>841 to 1,120</td><td>2</td><td>2.5</td></tr>
+</table></div>
+<p class="small">Source: <a href="https://www.putnam-fl.gov/wp-content/uploads/2026/08/HVAC_Sizing_-_HUD_MH_ada.pdf">Manufactured Home Cooling Equipment Sizing Guidelines for ENERGY STAR qualified manufactured homes and homes built to the HUD standards</a>, Putnam County Building &amp; Zoning, March 2012. Read from the chart image, December 22, 2026.</p>
+
+<h2>Where published figures disagree</h2>
+<div class="tbl-wrap"><table>
+<tr><th>Source</th><th>What it says for a 14x60</th></tr>
+<tr><td><a href="https://smartacsolutions.com/what-size-ac-do-i-need-for-my-mobile-home/">Smart AC Solutions</a></td><td>“A 14×60 single-wide is about 840 sq ft, needing roughly 17,000–21,000 BTU — about 1.5 tons.”</td></tr>
+<tr><td><a href="https://www.putnam-fl.gov/wp-content/uploads/2026/08/HVAC_Sizing_-_HUD_MH_ada.pdf">Manufactured-home cooling chart</a></td><td>Up to 840 sq ft: 2 tons in both columns</td></tr>
+</table></div>
+<p>Both sources agree on the 840 sq ft area. They differ on the tonnage, so treat either figure as a starting point and use a proper evaluation for the actual home.</p>
+
+<h2>Factors that matter, and Manual J</h2>
+<p>The chart itself says its cooling capacity estimates “are based on typical home configurations and assumed design conditions,” and that actual sizing “may differ from the values on the chart as determined by the manufacturer of the home, site conditions, or the contractor.” A load calculation such as Manual J looks at those conditions for one home.</p>
+
+<h2>Nearby sizes and tools</h2>
+<p>The nearest square-foot page is <a href="what-size-air-conditioner-for-800-sq-ft.html">what size air conditioner for 800 sq ft</a>. A larger home is covered by <a href="what-size-ac-unit-for-1000-sq-ft.html">what size AC unit for 1000 sq ft</a>. See how the rule of thumb works in <a href="how-many-btu-per-square-foot.html">how many BTU per square foot</a>. If the unit also heats, check <a href="heat-pump-sizing.html">heat pump sizing</a>.</p>
+
+<h2>Limits</h2>
+<p>This page reads one chart for manufactured homes and compares it with one guide's estimate. It is not a load calculation. Have a qualified person evaluate the home before you buy equipment.</p>
+
+<p>Compiled with AI assistance from the sources below. Spot an error? Email <!--email_off--><a href="mailto:jpanasuk@gmail.com">jpanasuk@gmail.com</a><!--/email_off-->.</p>
+<h2>Sources</h2>
+<ul>
+<li>Putnam County Building &amp; Zoning, “Manufactured Home Cooling Equipment Sizing Guidelines for ENERGY STAR qualified manufactured homes and homes built to the HUD standards” (March 2012, PDF). <a href="https://www.putnam-fl.gov/wp-content/uploads/2026/08/HVAC_Sizing_-_HUD_MH_ada.pdf">https://www.putnam-fl.gov/wp-content/uploads/2026/08/HVAC_Sizing_-_HUD_MH_ada.pdf</a>. Read December 22, 2026.</li>
+<li>Smart AC Solutions, “What Size AC Do I Need For My Mobile Home?”. <a href="https://smartacsolutions.com/what-size-ac-do-i-need-for-my-mobile-home/">https://smartacsolutions.com/what-size-ac-do-i-need-for-my-mobile-home/</a>. Read December 22, 2026.</li>
+</ul>
+</main>
+<footer>HVACLoadCalc · free HVAC sizing tools · pages may contain affiliate links · <a href="mini-split-room-size.html">mini-split guide</a> · <a href="duct-cfm-chart.html">duct CFM</a> · <a href="electric-baseboard-watts.html">baseboard watts</a> · Built by Jeremy Panasuk · <a href="/about.html">About &amp; how this was made</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a> · <a href="/methodology.html">Methodology</a></footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

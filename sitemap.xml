@@ -8,7 +8,7 @@
   </url>
   <url>
     <loc>https://hvac-load-calc.com/duct-cfm-chart.html</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -23,7 +23,7 @@
   </url>
   <url>
     <loc>https://hvac-load-calc.com/how-many-btu-per-square-foot.html</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://hvac-load-calc.com/what-size-ac-unit-for-1000-sq-ft.html</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -134,13 +134,13 @@
   </url>
   <url>
     <loc>https://hvac-load-calc.com/what-size-air-conditioner-for-700-sq-ft.html</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hvac-load-calc.com/what-size-air-conditioner-for-800-sq-ft.html</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -210,7 +210,7 @@
 
   <url>
     <loc>https://hvac-load-calc.com/heat-pump-sizing.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -295,6 +295,12 @@
   <url>
     <loc>https://hvac-load-calc.com/what-size-air-conditioner-for-large-living-room.html</loc>
     <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://hvac-load-calc.com/what-size-air-conditioner-for-a-14x60-mobile-home.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
